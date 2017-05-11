@@ -8,17 +8,31 @@
 
 ### Overview:
 
-[![Screen Shot 2017-05-11 at 9.42.11 AM.png](https://s11.postimg.org/7mwt64f5f/Screen_Shot_2017-05-11_at_9.42.11_AM.png)](https://postimg.org/image/yxi4e1i27/)
+[![Screen Shot 2017-05-11 at 9.42.11 AM.png](https://s29.postimg.org/gkhjxadzr/Screen_Shot_2017-05-11_at_9.42.11_AM.png)](https://postimg.org/image/3t3dqs47n/)
 
 ### 1. Map Area
 
 **(1) Pan Tool**
 
+Activating the pan tool allows the user to pan the map by left-dragging a mouse or dragging a finger across the map region.
+
 **(2) Reset Tool**
+
+The reset tool allows users to restore the map to the original view.
 
 **(3) Wheel Zoom Tool**
 
+The wheel zoom tool allows users to zoom the map in and out, centered on the current mouse location.
+
 **(4) Hover Tool**
+
+The hover tool pops up a tooltip showing host's basic information when the cursor is over a point. The information of the tooltip includes host name, host address, property type, room type, accommodates, number of bedrooms, number of bathrooms and daily rent price. An example of using hover tool is as below:
+
+
+
+**(5) Tap Select Tool**
+
+The tap selection tool allows users to select at a single point on the map by clicking a left mouse button, or tapping with a finger.
 
 ### 2. Selection Area
 
