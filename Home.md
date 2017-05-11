@@ -28,7 +28,7 @@ The wheel zoom tool allows users to zoom the map in and out, centered on the cur
 
 The hover tool pops up a tooltip showing host's basic information when the cursor is over a point. The information of the tooltip includes host name, host address, property type, room type, accommodates, number of bedrooms, number of bathrooms and daily rent price. An example of using hover tool is as below:
 
-
+[![Screen Shot 2017-05-11 at 1.14.10 PM.png](https://s30.postimg.org/6s1jc3c81/Screen_Shot_2017-05-11_at_1.14.10_PM.png)](https://postimg.org/image/ouum3b82l/)
 
 **(5) Tap Select Tool**
 
